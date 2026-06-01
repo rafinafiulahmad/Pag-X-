@@ -1,0 +1,2551 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dhaka",
+        "division": "Dhaka",
+        "population": 16340000,
+        "area_sq_km": 1463,
+        "primary_hazards": [
+          "Flood",
+          "Heatwave"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.4125,
+              23.9603
+            ],
+            [
+              90.5625,
+              23.8103
+            ],
+            [
+              90.4125,
+              23.660300000000003
+            ],
+            [
+              90.26249999999999,
+              23.8103
+            ],
+            [
+              90.4125,
+              23.9603
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gazipur",
+        "division": "Dhaka",
+        "population": 5000000,
+        "area_sq_km": 1741,
+        "primary_hazards": [
+          "Flood",
+          "Heatwave"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.4264,
+              24.152199999999997
+            ],
+            [
+              90.5764,
+              24.0022
+            ],
+            [
+              90.4264,
+              23.8522
+            ],
+            [
+              90.2764,
+              24.0022
+            ],
+            [
+              90.4264,
+              24.152199999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Narayanganj",
+        "division": "Dhaka",
+        "population": 3200000,
+        "area_sq_km": 684,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.5,
+              23.773799999999998
+            ],
+            [
+              90.65,
+              23.6238
+            ],
+            [
+              90.5,
+              23.4738
+            ],
+            [
+              90.35,
+              23.6238
+            ],
+            [
+              90.5,
+              23.773799999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manikganj",
+        "division": "Dhaka",
+        "population": 1530000,
+        "area_sq_km": 1378,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.0003,
+              24.014699999999998
+            ],
+            [
+              90.1503,
+              23.8647
+            ],
+            [
+              90.0003,
+              23.7147
+            ],
+            [
+              89.85029999999999,
+              23.8647
+            ],
+            [
+              90.0003,
+              24.014699999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Munshiganj",
+        "division": "Dhaka",
+        "population": 1620000,
+        "area_sq_km": 954,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.5297,
+              23.6922
+            ],
+            [
+              90.67970000000001,
+              23.5422
+            ],
+            [
+              90.5297,
+              23.392200000000003
+            ],
+            [
+              90.3797,
+              23.5422
+            ],
+            [
+              90.5297,
+              23.6922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Madaripur",
+        "division": "Dhaka",
+        "population": 1240000,
+        "area_sq_km": 1144,
+        "primary_hazards": [
+          "Flood",
+          "Cyclone"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.202,
+              23.3141
+            ],
+            [
+              90.352,
+              23.1641
+            ],
+            [
+              90.202,
+              23.014100000000003
+            ],
+            [
+              90.05199999999999,
+              23.1641
+            ],
+            [
+              90.202,
+              23.3141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shariatpur",
+        "division": "Dhaka",
+        "population": 1250000,
+        "area_sq_km": 1179,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.435,
+              23.3933
+            ],
+            [
+              90.58500000000001,
+              23.2433
+            ],
+            [
+              90.435,
+              23.093300000000003
+            ],
+            [
+              90.285,
+              23.2433
+            ],
+            [
+              90.435,
+              23.3933
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Faridpur",
+        "division": "Dhaka",
+        "population": 1960000,
+        "area_sq_km": 2073,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.8429,
+              23.756999999999998
+            ],
+            [
+              89.9929,
+              23.607
+            ],
+            [
+              89.8429,
+              23.457
+            ],
+            [
+              89.6929,
+              23.607
+            ],
+            [
+              89.8429,
+              23.756999999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gopalganj",
+        "division": "Dhaka",
+        "population": 1190000,
+        "area_sq_km": 1468,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.8266,
+              23.154999999999998
+            ],
+            [
+              89.9766,
+              23.005
+            ],
+            [
+              89.8266,
+              22.855
+            ],
+            [
+              89.6766,
+              23.005
+            ],
+            [
+              89.8266,
+              23.154999999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rajbari",
+        "division": "Dhaka",
+        "population": 1140000,
+        "area_sq_km": 1118,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.6444,
+              23.9074
+            ],
+            [
+              89.79440000000001,
+              23.7574
+            ],
+            [
+              89.6444,
+              23.607400000000002
+            ],
+            [
+              89.4944,
+              23.7574
+            ],
+            [
+              89.6444,
+              23.9074
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chittagong",
+        "division": "Chattogram",
+        "population": 9000000,
+        "area_sq_km": 5282,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.7832,
+              22.506899999999998
+            ],
+            [
+              91.9332,
+              22.3569
+            ],
+            [
+              91.7832,
+              22.2069
+            ],
+            [
+              91.63319999999999,
+              22.3569
+            ],
+            [
+              91.7832,
+              22.506899999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cox's Bazar",
+        "division": "Chattogram",
+        "population": 2880000,
+        "area_sq_km": 2492,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              92.0058,
+              21.577199999999998
+            ],
+            [
+              92.1558,
+              21.4272
+            ],
+            [
+              92.0058,
+              21.2772
+            ],
+            [
+              91.85579999999999,
+              21.4272
+            ],
+            [
+              92.0058,
+              21.577199999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Feni",
+        "division": "Chattogram",
+        "population": 1560000,
+        "area_sq_km": 928,
+        "primary_hazards": [
+          "Flood",
+          "Cyclone"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.3976,
+              23.164199999999997
+            ],
+            [
+              91.5476,
+              23.0142
+            ],
+            [
+              91.3976,
+              22.8642
+            ],
+            [
+              91.24759999999999,
+              23.0142
+            ],
+            [
+              91.3976,
+              23.164199999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Noakhali",
+        "division": "Chattogram",
+        "population": 3400000,
+        "area_sq_km": 4202,
+        "primary_hazards": [
+          "Cyclone",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.0993,
+              23.019599999999997
+            ],
+            [
+              91.2493,
+              22.8696
+            ],
+            [
+              91.0993,
+              22.7196
+            ],
+            [
+              90.9493,
+              22.8696
+            ],
+            [
+              91.0993,
+              23.019599999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lakshmipur",
+        "division": "Chattogram",
+        "population": 1900000,
+        "area_sq_km": 1456,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.8281,
+              23.0946
+            ],
+            [
+              90.97810000000001,
+              22.9446
+            ],
+            [
+              90.8281,
+              22.794600000000003
+            ],
+            [
+              90.6781,
+              22.9446
+            ],
+            [
+              90.8281,
+              23.0946
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Comilla",
+        "division": "Chattogram",
+        "population": 6400000,
+        "area_sq_km": 3085,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.1809,
+              23.610699999999998
+            ],
+            [
+              91.3309,
+              23.4607
+            ],
+            [
+              91.1809,
+              23.3107
+            ],
+            [
+              91.03089999999999,
+              23.4607
+            ],
+            [
+              91.1809,
+              23.610699999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chandpur",
+        "division": "Chattogram",
+        "population": 2600000,
+        "area_sq_km": 1704,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.6597,
+              23.3833
+            ],
+            [
+              90.8097,
+              23.2333
+            ],
+            [
+              90.6597,
+              23.0833
+            ],
+            [
+              90.5097,
+              23.2333
+            ],
+            [
+              90.6597,
+              23.3833
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brahmanbaria",
+        "division": "Chattogram",
+        "population": 3000000,
+        "area_sq_km": 1927,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.1115,
+              24.110799999999998
+            ],
+            [
+              91.26150000000001,
+              23.9608
+            ],
+            [
+              91.1115,
+              23.8108
+            ],
+            [
+              90.9615,
+              23.9608
+            ],
+            [
+              91.1115,
+              24.110799999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rangamati",
+        "division": "Chattogram",
+        "population": 650000,
+        "area_sq_km": 6116,
+        "primary_hazards": [
+          "Flood",
+          "Landslide"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              92.2004,
+              22.795099999999998
+            ],
+            [
+              92.35040000000001,
+              22.6451
+            ],
+            [
+              92.2004,
+              22.4951
+            ],
+            [
+              92.0504,
+              22.6451
+            ],
+            [
+              92.2004,
+              22.795099999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bandarban",
+        "division": "Chattogram",
+        "population": 430000,
+        "area_sq_km": 4479,
+        "primary_hazards": [
+          "Flood",
+          "Landslide"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              92.2183,
+              22.345299999999998
+            ],
+            [
+              92.3683,
+              22.1953
+            ],
+            [
+              92.2183,
+              22.0453
+            ],
+            [
+              92.0683,
+              22.1953
+            ],
+            [
+              92.2183,
+              22.345299999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khagrachhari",
+        "division": "Chattogram",
+        "population": 700000,
+        "area_sq_km": 2699,
+        "primary_hazards": [
+          "Flood",
+          "Landslide"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.9847,
+              23.269299999999998
+            ],
+            [
+              92.13470000000001,
+              23.1193
+            ],
+            [
+              91.9847,
+              22.9693
+            ],
+            [
+              91.8347,
+              23.1193
+            ],
+            [
+              91.9847,
+              23.269299999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sylhet",
+        "division": "Sylhet",
+        "population": 4000000,
+        "area_sq_km": 3490,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.8687,
+              25.0449
+            ],
+            [
+              92.01870000000001,
+              24.8949
+            ],
+            [
+              91.8687,
+              24.7449
+            ],
+            [
+              91.7187,
+              24.8949
+            ],
+            [
+              91.8687,
+              25.0449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sunamganj",
+        "division": "Sylhet",
+        "population": 2700000,
+        "area_sq_km": 3747,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.399,
+              25.215799999999998
+            ],
+            [
+              91.549,
+              25.0658
+            ],
+            [
+              91.399,
+              24.9158
+            ],
+            [
+              91.249,
+              25.0658
+            ],
+            [
+              91.399,
+              25.215799999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Habiganj",
+        "division": "Sylhet",
+        "population": 2300000,
+        "area_sq_km": 2636,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.4152,
+              24.5245
+            ],
+            [
+              91.5652,
+              24.3745
+            ],
+            [
+              91.4152,
+              24.224500000000003
+            ],
+            [
+              91.2652,
+              24.3745
+            ],
+            [
+              91.4152,
+              24.5245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moulvibazar",
+        "division": "Sylhet",
+        "population": 2100000,
+        "area_sq_km": 2799,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.7774,
+              24.639799999999997
+            ],
+            [
+              91.9274,
+              24.4898
+            ],
+            [
+              91.7774,
+              24.3398
+            ],
+            [
+              91.6274,
+              24.4898
+            ],
+            [
+              91.7774,
+              24.639799999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rajshahi",
+        "division": "Rajshahi",
+        "population": 2600000,
+        "area_sq_km": 2425,
+        "primary_hazards": [
+          "Drought",
+          "Heatwave",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.6042,
+              24.5245
+            ],
+            [
+              88.75420000000001,
+              24.3745
+            ],
+            [
+              88.6042,
+              24.224500000000003
+            ],
+            [
+              88.4542,
+              24.3745
+            ],
+            [
+              88.6042,
+              24.5245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chapai Nawabganj",
+        "division": "Rajshahi",
+        "population": 1680000,
+        "area_sq_km": 1702,
+        "primary_hazards": [
+          "Drought",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.2736,
+              24.746599999999997
+            ],
+            [
+              88.42360000000001,
+              24.5966
+            ],
+            [
+              88.2736,
+              24.4466
+            ],
+            [
+              88.1236,
+              24.5966
+            ],
+            [
+              88.2736,
+              24.746599999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Naogaon",
+        "division": "Rajshahi",
+        "population": 2600000,
+        "area_sq_km": 3435,
+        "primary_hazards": [
+          "Drought",
+          "Heatwave"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.9312,
+              24.9436
+            ],
+            [
+              89.08120000000001,
+              24.7936
+            ],
+            [
+              88.9312,
+              24.643600000000003
+            ],
+            [
+              88.7812,
+              24.7936
+            ],
+            [
+              88.9312,
+              24.9436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Natore",
+        "division": "Rajshahi",
+        "population": 1700000,
+        "area_sq_km": 1900,
+        "primary_hazards": [
+          "Flood",
+          "Drought"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.9881,
+              24.5703
+            ],
+            [
+              89.13810000000001,
+              24.4203
+            ],
+            [
+              88.9881,
+              24.270300000000002
+            ],
+            [
+              88.8381,
+              24.4203
+            ],
+            [
+              88.9881,
+              24.5703
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sirajganj",
+        "division": "Rajshahi",
+        "population": 3200000,
+        "area_sq_km": 2498,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.7009,
+              24.603399999999997
+            ],
+            [
+              89.85090000000001,
+              24.4534
+            ],
+            [
+              89.7009,
+              24.3034
+            ],
+            [
+              89.5509,
+              24.4534
+            ],
+            [
+              89.7009,
+              24.603399999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pabna",
+        "division": "Rajshahi",
+        "population": 2600000,
+        "area_sq_km": 2371,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.2372,
+              24.156399999999998
+            ],
+            [
+              89.3872,
+              24.0064
+            ],
+            [
+              89.2372,
+              23.8564
+            ],
+            [
+              89.0872,
+              24.0064
+            ],
+            [
+              89.2372,
+              24.156399999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bogura",
+        "division": "Rajshahi",
+        "population": 3600000,
+        "area_sq_km": 2919,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.3697,
+              25.000999999999998
+            ],
+            [
+              89.5197,
+              24.851
+            ],
+            [
+              89.3697,
+              24.701
+            ],
+            [
+              89.21969999999999,
+              24.851
+            ],
+            [
+              89.3697,
+              25.000999999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Joypurhat",
+        "division": "Rajshahi",
+        "population": 950000,
+        "area_sq_km": 965,
+        "primary_hazards": [
+          "Drought"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.0167,
+              25.25
+            ],
+            [
+              89.1667,
+              25.1
+            ],
+            [
+              89.0167,
+              24.950000000000003
+            ],
+            [
+              88.8667,
+              25.1
+            ],
+            [
+              89.0167,
+              25.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rangpur",
+        "division": "Rangpur",
+        "population": 3000000,
+        "area_sq_km": 2397,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.2752,
+              25.8939
+            ],
+            [
+              89.4252,
+              25.7439
+            ],
+            [
+              89.2752,
+              25.5939
+            ],
+            [
+              89.12519999999999,
+              25.7439
+            ],
+            [
+              89.2752,
+              25.8939
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dinajpur",
+        "division": "Rangpur",
+        "population": 3100000,
+        "area_sq_km": 3438,
+        "primary_hazards": [
+          "Flood",
+          "Drought"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.6332,
+              25.7779
+            ],
+            [
+              88.78320000000001,
+              25.6279
+            ],
+            [
+              88.6332,
+              25.4779
+            ],
+            [
+              88.4832,
+              25.6279
+            ],
+            [
+              88.6332,
+              25.7779
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kurigram",
+        "division": "Rangpur",
+        "population": 2200000,
+        "area_sq_km": 2296,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.636,
+              25.9544
+            ],
+            [
+              89.786,
+              25.8044
+            ],
+            [
+              89.636,
+              25.654400000000003
+            ],
+            [
+              89.48599999999999,
+              25.8044
+            ],
+            [
+              89.636,
+              25.9544
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lalmonirhat",
+        "division": "Rangpur",
+        "population": 1280000,
+        "area_sq_km": 1239,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.2847,
+              26.1423
+            ],
+            [
+              89.4347,
+              25.9923
+            ],
+            [
+              89.2847,
+              25.8423
+            ],
+            [
+              89.1347,
+              25.9923
+            ],
+            [
+              89.2847,
+              26.1423
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nilphamari",
+        "division": "Rangpur",
+        "population": 1800000,
+        "area_sq_km": 1542,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.856,
+              26.0812
+            ],
+            [
+              89.006,
+              25.9312
+            ],
+            [
+              88.856,
+              25.781200000000002
+            ],
+            [
+              88.70599999999999,
+              25.9312
+            ],
+            [
+              88.856,
+              26.0812
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gaibandha",
+        "division": "Rangpur",
+        "population": 2500000,
+        "area_sq_km": 2179,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.5281,
+              25.4789
+            ],
+            [
+              89.6781,
+              25.3289
+            ],
+            [
+              89.5281,
+              25.178900000000002
+            ],
+            [
+              89.37809999999999,
+              25.3289
+            ],
+            [
+              89.5281,
+              25.4789
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Thakurgaon",
+        "division": "Rangpur",
+        "population": 1450000,
+        "area_sq_km": 1810,
+        "primary_hazards": [
+          "Flood",
+          "Drought"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.4582,
+              26.1818
+            ],
+            [
+              88.60820000000001,
+              26.0318
+            ],
+            [
+              88.4582,
+              25.881800000000002
+            ],
+            [
+              88.3082,
+              26.0318
+            ],
+            [
+              88.4582,
+              26.1818
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Panchagarh",
+        "division": "Rangpur",
+        "population": 1080000,
+        "area_sq_km": 1404,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.5497,
+              26.4908
+            ],
+            [
+              88.6997,
+              26.3408
+            ],
+            [
+              88.5497,
+              26.190800000000003
+            ],
+            [
+              88.3997,
+              26.3408
+            ],
+            [
+              88.5497,
+              26.4908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mymensingh",
+        "division": "Mymensingh",
+        "population": 5600000,
+        "area_sq_km": 4363,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.4203,
+              24.8971
+            ],
+            [
+              90.5703,
+              24.7471
+            ],
+            [
+              90.4203,
+              24.5971
+            ],
+            [
+              90.27029999999999,
+              24.7471
+            ],
+            [
+              90.4203,
+              24.8971
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Netrokona",
+        "division": "Mymensingh",
+        "population": 2250000,
+        "area_sq_km": 2810,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.727,
+              25.0202
+            ],
+            [
+              90.87700000000001,
+              24.8702
+            ],
+            [
+              90.727,
+              24.720200000000002
+            ],
+            [
+              90.577,
+              24.8702
+            ],
+            [
+              90.727,
+              25.0202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kishoreganj",
+        "division": "Mymensingh",
+        "population": 3100000,
+        "area_sq_km": 2689,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.7766,
+              24.5949
+            ],
+            [
+              90.92660000000001,
+              24.4449
+            ],
+            [
+              90.7766,
+              24.294900000000002
+            ],
+            [
+              90.6266,
+              24.4449
+            ],
+            [
+              90.7766,
+              24.5949
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jamalpur",
+        "division": "Mymensingh",
+        "population": 2550000,
+        "area_sq_km": 2031,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.9414,
+              25.0549
+            ],
+            [
+              90.09140000000001,
+              24.9049
+            ],
+            [
+              89.9414,
+              24.754900000000003
+            ],
+            [
+              89.7914,
+              24.9049
+            ],
+            [
+              89.9414,
+              25.0549
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sherpur",
+        "division": "Mymensingh",
+        "population": 1490000,
+        "area_sq_km": 1363,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.0152,
+              25.1698
+            ],
+            [
+              90.1652,
+              25.0198
+            ],
+            [
+              90.0152,
+              24.8698
+            ],
+            [
+              89.86519999999999,
+              25.0198
+            ],
+            [
+              90.0152,
+              25.1698
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khulna",
+        "division": "Khulna",
+        "population": 2600000,
+        "area_sq_km": 4394,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.5403,
+              22.9956
+            ],
+            [
+              89.69030000000001,
+              22.8456
+            ],
+            [
+              89.5403,
+              22.695600000000002
+            ],
+            [
+              89.3903,
+              22.8456
+            ],
+            [
+              89.5403,
+              22.9956
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Satkhira",
+        "division": "Khulna",
+        "population": 2030000,
+        "area_sq_km": 3858,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.0705,
+              22.868499999999997
+            ],
+            [
+              89.2205,
+              22.7185
+            ],
+            [
+              89.0705,
+              22.5685
+            ],
+            [
+              88.92049999999999,
+              22.7185
+            ],
+            [
+              89.0705,
+              22.868499999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bagerhat",
+        "division": "Khulna",
+        "population": 1750000,
+        "area_sq_km": 3959,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.7854,
+              22.8102
+            ],
+            [
+              89.9354,
+              22.6602
+            ],
+            [
+              89.7854,
+              22.5102
+            ],
+            [
+              89.63539999999999,
+              22.6602
+            ],
+            [
+              89.7854,
+              22.8102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jessore",
+        "division": "Khulna",
+        "population": 2900000,
+        "area_sq_km": 2606,
+        "primary_hazards": [
+          "Flood",
+          "Drought"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.2167,
+              23.316699999999997
+            ],
+            [
+              89.36670000000001,
+              23.1667
+            ],
+            [
+              89.2167,
+              23.0167
+            ],
+            [
+              89.0667,
+              23.1667
+            ],
+            [
+              89.2167,
+              23.316699999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Narail",
+        "division": "Khulna",
+        "population": 760000,
+        "area_sq_km": 990,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.5122,
+              23.3239
+            ],
+            [
+              89.66220000000001,
+              23.1739
+            ],
+            [
+              89.5122,
+              23.0239
+            ],
+            [
+              89.3622,
+              23.1739
+            ],
+            [
+              89.5122,
+              23.3239
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Magura",
+        "division": "Khulna",
+        "population": 920000,
+        "area_sq_km": 1059,
+        "primary_hazards": [
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.4192,
+              23.638399999999997
+            ],
+            [
+              89.56920000000001,
+              23.4884
+            ],
+            [
+              89.4192,
+              23.3384
+            ],
+            [
+              89.2692,
+              23.4884
+            ],
+            [
+              89.4192,
+              23.638399999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jhenaidah",
+        "division": "Khulna",
+        "population": 1720000,
+        "area_sq_km": 1963,
+        "primary_hazards": [
+          "Drought",
+          "Heatwave"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.1525,
+              23.694699999999997
+            ],
+            [
+              89.30250000000001,
+              23.5447
+            ],
+            [
+              89.1525,
+              23.3947
+            ],
+            [
+              89.0025,
+              23.5447
+            ],
+            [
+              89.1525,
+              23.694699999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chuadanga",
+        "division": "Khulna",
+        "population": 1230000,
+        "area_sq_km": 1156,
+        "primary_hazards": [
+          "Drought",
+          "Heatwave"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.8417,
+              23.7901
+            ],
+            [
+              88.99170000000001,
+              23.6401
+            ],
+            [
+              88.8417,
+              23.4901
+            ],
+            [
+              88.6917,
+              23.6401
+            ],
+            [
+              88.8417,
+              23.7901
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Meherpur",
+        "division": "Khulna",
+        "population": 680000,
+        "area_sq_km": 716,
+        "primary_hazards": [
+          "Drought",
+          "Heatwave"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.6318,
+              23.9121
+            ],
+            [
+              88.7818,
+              23.7621
+            ],
+            [
+              88.6318,
+              23.6121
+            ],
+            [
+              88.48179999999999,
+              23.7621
+            ],
+            [
+              88.6318,
+              23.9121
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kushtia",
+        "division": "Khulna",
+        "population": 2120000,
+        "area_sq_km": 1608,
+        "primary_hazards": [
+          "Drought",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.1191,
+              24.051399999999997
+            ],
+            [
+              89.26910000000001,
+              23.9014
+            ],
+            [
+              89.1191,
+              23.7514
+            ],
+            [
+              88.9691,
+              23.9014
+            ],
+            [
+              89.1191,
+              24.051399999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barisal",
+        "division": "Barishal",
+        "population": 2900000,
+        "area_sq_km": 2784,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.3535,
+              22.851
+            ],
+            [
+              90.5035,
+              22.701
+            ],
+            [
+              90.3535,
+              22.551000000000002
+            ],
+            [
+              90.20349999999999,
+              22.701
+            ],
+            [
+              90.3535,
+              22.851
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bhola",
+        "division": "Barishal",
+        "population": 1980000,
+        "area_sq_km": 3403,
+        "primary_hazards": [
+          "Cyclone",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.6482,
+              22.8359
+            ],
+            [
+              90.79820000000001,
+              22.6859
+            ],
+            [
+              90.6482,
+              22.5359
+            ],
+            [
+              90.4982,
+              22.6859
+            ],
+            [
+              90.6482,
+              22.8359
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Patuakhali",
+        "division": "Barishal",
+        "population": 1730000,
+        "area_sq_km": 3221,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.329,
+              22.5096
+            ],
+            [
+              90.479,
+              22.3596
+            ],
+            [
+              90.329,
+              22.209600000000002
+            ],
+            [
+              90.17899999999999,
+              22.3596
+            ],
+            [
+              90.329,
+              22.5096
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barguna",
+        "division": "Barishal",
+        "population": 960000,
+        "area_sq_km": 1831,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.1269,
+              22.303099999999997
+            ],
+            [
+              90.27690000000001,
+              22.1531
+            ],
+            [
+              90.1269,
+              22.0031
+            ],
+            [
+              89.9769,
+              22.1531
+            ],
+            [
+              90.1269,
+              22.303099999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pirojpur",
+        "division": "Barishal",
+        "population": 1180000,
+        "area_sq_km": 1277,
+        "primary_hazards": [
+          "Cyclone",
+          "Flood"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.9759,
+              22.729499999999998
+            ],
+            [
+              90.1259,
+              22.5795
+            ],
+            [
+              89.9759,
+              22.4295
+            ],
+            [
+              89.82589999999999,
+              22.5795
+            ],
+            [
+              89.9759,
+              22.729499999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jhalokati",
+        "division": "Barishal",
+        "population": 710000,
+        "area_sq_km": 716,
+        "primary_hazards": [
+          "Flood",
+          "Cyclone"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.1988,
+              22.790999999999997
+            ],
+            [
+              90.34880000000001,
+              22.641
+            ],
+            [
+              90.1988,
+              22.491
+            ],
+            [
+              90.0488,
+              22.641
+            ],
+            [
+              90.1988,
+              22.790999999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shariatpur",
+        "division": "Dhaka",
+        "population": 1250000,
+        "area_sq_km": 1179,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.435,
+              23.3933
+            ],
+            [
+              90.58500000000001,
+              23.2433
+            ],
+            [
+              90.435,
+              23.093300000000003
+            ],
+            [
+              90.285,
+              23.2433
+            ],
+            [
+              90.435,
+              23.3933
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tangail",
+        "division": "Dhaka",
+        "population": 4000000,
+        "area_sq_km": 3414,
+        "primary_hazards": [
+          "Flood",
+          "River Erosion"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              89.9167,
+              24.4012
+            ],
+            [
+              90.06670000000001,
+              24.2512
+            ],
+            [
+              89.9167,
+              24.101200000000002
+            ],
+            [
+              89.7667,
+              24.2512
+            ],
+            [
+              89.9167,
+              24.4012
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

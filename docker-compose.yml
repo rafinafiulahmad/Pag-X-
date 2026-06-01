@@ -1,0 +1,88 @@
+version: '3.9'
+
+# ── PAG-X Full Stack Deployment ───────────────────────────────────────────────
+# Services:
+#   backend  — Flask API (port 5001)
+#   frontend — React SPA served via nginx (port 3000)
+#   db       — PostgreSQL (optional; remove to use SQLite)
+#
+# Quick start:
+#   cp .env.example .env   # Fill in API keys
+#   docker compose up -d
+#   Open http://localhost:3000
+
+services:
+
+  # ── Flask API Backend ───────────────────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pagx-backend
+    restart: unless-stopped
+    ports:
+      - "5001:5001"
+    environment:
+      # Required
+      JWT_SECRET: ${JWT_SECRET:-changeme-generate-with-secrets-token-hex-32}
+      PORT: 5001
+      FLASK_DEBUG: ${FLASK_DEBUG:-false}
+      # Weather API (optional — physics fallback if absent)
+      WEATHER_API_KEY: ${WEATHER_API_KEY:-}
+      OPENWEATHER_API_KEY: ${OPENWEATHER_API_KEY:-}
+      # Gemini AI (optional — rich offline fallback if absent)
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      # PostgreSQL (optional — SQLite if absent)
+      POSTGRES_HOST: ${POSTGRES_HOST:-}
+      POSTGRES_PORT: ${POSTGRES_PORT:-5432}
+      POSTGRES_DB: ${POSTGRES_DB:-pag_system}
+      POSTGRES_USER: ${POSTGRES_USER:-}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+    volumes:
+      - pagx_db:/app/pag_system.db
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5001/api/alerts')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    networks:
+      - pagx-net
+
+  # ── React Frontend (production build served via nginx) ──────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.frontend
+    container_name: pagx-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - pagx-net
+
+  # ── PostgreSQL (optional — comment out to use SQLite) ──────────────────────
+  # db:
+  #   image: postgres:15-alpine
+  #   container_name: pagx-postgres
+  #   restart: unless-stopped
+  #   environment:
+  #     POSTGRES_DB: ${POSTGRES_DB:-pag_system}
+  #     POSTGRES_USER: ${POSTGRES_USER:-pag_admin}
+  #     POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+  #   volumes:
+  #     - pagx_postgres:/var/lib/postgresql/data
+  #     - ./data/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+  #   networks:
+  #     - pagx-net
+
+volumes:
+  pagx_db:
+  # pagx_postgres:  # Uncomment with db service
+
+networks:
+  pagx-net:
+    driver: bridge

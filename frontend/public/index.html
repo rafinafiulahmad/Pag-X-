@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PAG-X: Predictive Anticipatory Governance for Climate Resilience — Bangladesh's AI-powered national disaster intelligence platform." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>PAG-X | Climate Intelligence Platform — Bangladesh</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS v3 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          },
+          colors: {
+            pagx: {
+              bg: '#060b14',
+              surface: '#0d1626',
+              card: '#111827',
+              border: '#1e2d40',
+              accent: '#10b981',
+              accentDark: '#065f46',
+              accentGlow: 'rgba(16,185,129,0.15)',
+              blue: '#3b82f6',
+              cyan: '#06b6d4',
+              red: '#ef4444',
+              orange: '#f97316',
+              yellow: '#eab308',
+              purple: '#8b5cf6',
+            }
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s ease-in-out infinite',
+            'ping-slow': 'ping 2s cubic-bezier(0,0,0.2,1) infinite',
+            'shimmer': 'shimmer 2s linear infinite',
+            'slide-up': 'slideUp 0.4s ease-out',
+            'fade-in': 'fadeIn 0.3s ease-out',
+            'glow-pulse': 'glowPulse 2s ease-in-out infinite',
+            'scale-up': 'scaleUp 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275)',
+          },
+          keyframes: {
+            shimmer: { '0%': {backgroundPosition:'200% 0'}, '100%': {backgroundPosition:'-200% 0'} },
+            slideUp: { '0%': {opacity:'0',transform:'translateY(12px)'}, '100%': {opacity:'1',transform:'translateY(0)'} },
+            fadeIn: { '0%': {opacity:'0'}, '100%': {opacity:'1'} },
+            glowPulse: { '0%,100%': {boxShadow:'0 0 8px rgba(16,185,129,0.3)'}, '50%': {boxShadow:'0 0 24px rgba(16,185,129,0.7)'} },
+            scaleUp: { '0%': {opacity:'0',transform:'scale(0.92)'}, '100%': {opacity:'1',transform:'scale(1)'} }
+          },
+          backgroundImage: {
+            'grid-pattern': "linear-gradient(rgba(16,185,129,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(16,185,129,0.03) 1px, transparent 1px)",
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <style>
+    * { box-sizing: border-box; }
+    body { 
+      background-color: #060b14; 
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 4px; height: 4px; }
+    ::-webkit-scrollbar-track { background: #0d1626; }
+    ::-webkit-scrollbar-thumb { background: #1e2d40; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #10b981; }
+    /* Leaflet dark override */
+    .leaflet-container { background: #060b14 !important; }
+    .leaflet-control-zoom a { background: #111827 !important; color: #10b981 !important; border-color: #1e2d40 !important; }
+    .leaflet-popup-content-wrapper { background: #111827 !important; border: 1px solid #1e2d40 !important; color: #e2e8f0 !important; border-radius: 12px !important; }
+    .leaflet-popup-tip { background: #111827 !important; }
+    /* Risk badge pulse */
+    @keyframes criticalPulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+    .critical-pulse { animation: criticalPulse 1.5s ease-in-out infinite; }
+    /* Glass card */
+    .glass { background: rgba(13,22,38,0.7); backdrop-filter: blur(12px); }
+    /* Gauge track */
+    .gauge-track { stroke: #1e2d40; }
+    /* Number counter animation */
+    .counter { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+{
+  "_source": "EM-DAT CRED + FAO GIEWS + Bangladesh Meteorological Department Drought Monitor",
+  "_citation": "EM-DAT CRED 2024; FAO Global Information and Early Warning System (GIEWS); BMD Drought Assessment Reports 2005-2023",
+  "_license": "Free for academic and non-commercial research use",
+  "_coverage": "Drought and heatwave events in Bangladesh 1979-2024",
+  "drought_events": [
+    {
+      "event_id": "BD-DRG-1979-01",
+      "year": 1979,
+      "month": 4,
+      "type": "Drought",
+      "districts_affected": ["Rajshahi", "Chapai Nawabganj", "Naogaon", "Natore", "Joypurhat", "Bogura", "Pabna"],
+      "crop_loss_percent": 38,
+      "people_affected": 7800000,
+      "economic_loss_usd_million": 215,
+      "peak_soil_moisture_deficit_percent": 72,
+      "severity_index": 8.1,
+      "data_source": "EM-DAT CRED + FAO GIEWS"
+    },
+    {
+      "event_id": "BD-DRG-1994-01",
+      "year": 1994,
+      "month": 4,
+      "type": "Drought",
+      "districts_affected": ["Rajshahi", "Dinajpur", "Chapai Nawabganj", "Naogaon", "Bogura", "Joypurhat"],
+      "crop_loss_percent": 31,
+      "people_affected": 5400000,
+      "economic_loss_usd_million": 178,
+      "peak_soil_moisture_deficit_percent": 65,
+      "severity_index": 7.6,
+      "data_source": "EM-DAT CRED"
+    },
+    {
+      "event_id": "BD-DRG-2006-01",
+      "year": 2006,
+      "month": 4,
+      "type": "Drought",
+      "districts_affected": ["Rajshahi", "Chapai Nawabganj", "Naogaon", "Chuadanga", "Jhenaidah", "Meherpur", "Kushtia"],
+      "crop_loss_percent": 27,
+      "people_affected": 4100000,
+      "economic_loss_usd_million": 132,
+      "peak_soil_moisture_deficit_percent": 58,
+      "severity_index": 7.2,
+      "data_source": "EM-DAT CRED + BMD Drought Report 2006"
+    },
+    {
+      "event_id": "BD-DRG-2010-01",
+      "year": 2010,
+      "month": 3,
+      "type": "Drought",
+      "districts_affected": ["Rajshahi", "Chapai Nawabganj", "Naogaon", "Joypurhat", "Bogura", "Sirajganj"],
+      "crop_loss_percent": 24,
+      "people_affected": 3700000,
+      "economic_loss_usd_million": 112,
+      "peak_soil_moisture_deficit_percent": 61,
+      "severity_index": 7.0,
+      "data_source": "EM-DAT CRED + BMD"
+    }
+  ],
+  "heatwave_events": [
+    {
+      "event_id": "BD-HW-2014-01",
+      "year": 2014,
+      "month": 4,
+      "type": "Heatwave",
+      "max_temp_recorded_c": 42.2,
+      "location": "Rajshahi",
+      "districts_affected": ["Rajshahi", "Chapai Nawabganj", "Naogaon", "Dhaka", "Chuadanga", "Jhenaidah"],
+      "deaths_heat_related": 18,
+      "people_affected": 6200000,
+      "severity_index": 7.5,
+      "data_source": "BMD + WHO SEARO"
+    },
+    {
+      "event_id": "BD-HW-2019-01",
+      "year": 2019,
+      "month": 4,
+      "type": "Heatwave",
+      "max_temp_recorded_c": 43.1,
+      "location": "Chuadanga",
+      "districts_affected": ["Chuadanga", "Rajshahi", "Dhaka", "Gazipur", "Naogaon", "Joypurhat"],
+      "deaths_heat_related": 24,
+      "people_affected": 8900000,
+      "severity_index": 8.2,
+      "data_source": "BMD + WHO SEARO + DDM Bangladesh"
+    },
+    {
+      "event_id": "BD-HW-2023-01",
+      "year": 2023,
+      "month": 4,
+      "type": "Heatwave",
+      "max_temp_recorded_c": 42.6,
+      "location": "Dhaka",
+      "districts_affected": ["Dhaka", "Gazipur", "Narayanganj", "Rajshahi", "Chuadanga", "Kushtia"],
+      "deaths_heat_related": 15,
+      "people_affected": 14500000,
+      "severity_index": 8.5,
+      "data_source": "BMD + WMO Heatwave Bulletin 2023"
+    },
+    {
+      "event_id": "BD-HW-2024-01",
+      "year": 2024,
+      "month": 4,
+      "type": "Heatwave",
+      "max_temp_recorded_c": 43.8,
+      "location": "Chuadanga",
+      "districts_affected": ["Chuadanga", "Rajshahi", "Dhaka", "Gazipur", "Jhenaidah", "Meherpur"],
+      "deaths_heat_related": 31,
+      "people_affected": 17200000,
+      "severity_index": 9.0,
+      "data_source": "BMD + WHO + EM-DAT CRED 2024"
+    }
+  ]
+}
